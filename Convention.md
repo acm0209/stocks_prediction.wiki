@@ -1,3 +1,4 @@
+# git convention
 ### Branch
 
 | **Item**   |
@@ -18,7 +19,8 @@
 | BUGFIX     | modify Bug or Issue modify       |
 | TEST       | change testcode                  |
 
-### code
+# code convention
+### Naming rule
 
 |  **Item**   |    **Rule**      |
 | ---------- | ----------------  |
